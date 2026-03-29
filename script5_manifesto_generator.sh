@@ -1,13 +1,6 @@
 #!/bin/bash
 # Script 5: Open Source Manifesto Generator
-# Author: [Your Name] | Course: Open Source Software
-# Purpose: Interactively asks the user 3 questions and generates a personalised
-#          open-source philosophy statement, saving it to a .txt file.
-
-# --- Alias concept (demonstrated via comment, as aliases work in interactive shells) ---
-# In an interactive shell you could type: alias gs='git status'
-# Aliases are shortcuts that reduce repetitive typing — a small example of
-# the open-source value of sharing tools that make everyone's work easier.
+# Author: CHETAN SHARMA | Course: Open Source Software
 
 echo "=============================================="
 echo "   The Open Source Manifesto Generator"
@@ -16,7 +9,7 @@ echo ""
 echo "Answer three questions to generate your personal open source manifesto."
 echo ""
 
-# --- Read user input interactively using 'read' ---
+# --- It will read user input interactively using 'read' ---
 # -p flag shows a prompt message before waiting for input
 
 read -p "1. Name one open-source tool you use every day: " TOOL

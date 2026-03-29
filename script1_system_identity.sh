@@ -1,24 +1,23 @@
 #!/bin/bash
 # Script 1: System Identity Report
-# Author: [Your Name] | Course: Open Source Software
-# Purpose: Displays a welcome screen with system info and open-source license details
-# Chosen Software: Python (PSF License)
+# Author: CHETAN SHARMA | Course: Open Source Software
 
-# --- Student Variables ---
-STUDENT_NAME="[Your Name]"          # Replace with your actual name
-REG_NUMBER="[Your Roll Number]"     # Replace with your registration number
-SOFTWARE_CHOICE="Python"            # Chosen open-source software
 
-# --- Gather system information using command substitution $() ---
-KERNEL=$(uname -r)                  # Gets the Linux kernel version
-USER_NAME=$(whoami)                 # Gets the currently logged-in username
-HOME_DIR=$HOME                      # Gets the home directory of current user
-UPTIME=$(uptime -p)                 # Gets human-readable system uptime
-CURRENT_DATE=$(date '+%d %B %Y %H:%M:%S')   # Gets current date and time
-DISTRO=$(cat /etc/os-release | grep PRETTY_NAME | cut -d= -f2 | tr -d '"')  # Gets distro name
+# --- Variables ---
+STUDENT_NAME="CHETAN SHARMA"         
+REG_NUMBER="24MEI10022"     
+SOFTWARE_CHOICE="Python"            
+
+# --- system information ---
+KERNEL=$(uname -r)                  
+USER_NAME=$(whoami)                 
+HOME_DIR=$HOME                      
+UPTIME=$(uptime -p)                 
+CURRENT_DATE=$(date '+%d %B %Y %H:%M:%S')   
+DISTRO=$(cat /etc/os-release | grep PRETTY_NAME | cut -d= -f2 | tr -d '"')  
 
 # --- Python-specific info ---
-PYTHON_VERSION=$(python3 --version 2>/dev/null || echo "Python3 not found")  # Gets Python version
+PYTHON_VERSION=$(python3 --version 2>/dev/null || echo "Python3 not found")  
 
 # --- Display the welcome screen ---
 echo "=============================================="

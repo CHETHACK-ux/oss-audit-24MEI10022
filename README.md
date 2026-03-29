@@ -7,7 +7,7 @@
 ---
 
 ## About This Project
-This repository is part of "The Open Source Audit" capstone project. It contains five shell scripts that demonstrate practical Linux skills while exploring the open-source philosophy behind Python.
+This repository is part of "The Open Source Audit" capstone project. This repository contains five shell scripts that demonstrate practical Linux skills while exploring the open-source philosophy behind Python.
 
 ---
 
